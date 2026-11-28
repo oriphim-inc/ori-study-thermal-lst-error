@@ -1,3 +1,9 @@
+> **What 1 K means at the ground: land surface temperature error from orbit.** A study Ori built and ran from public data. Report: [report/report.pdf](report/report.pdf). The Sceptic's review is in [notes/review.md](notes/review.md); limits are in [LIMITS.md](LIMITS.md). [oriphim.com](https://oriphim.com)
+>
+> Built only from public sources. No company's internal data was used, and no company has reviewed it.
+>
+> How this repo was made: Ori built and ran the project and wrote the report. Its run reached its budget cap during the Sceptic's second review, after the first review's fixes were made; the Sceptic then reviewed the report drafts. Afterwards, Oriphim asked Ori to drop one check (C15), which had taken Oriphim's own name for the company the open-study rule meant, and rebuilt the report with Ori's own build step after that change (only the checks paragraph changed). notes/review.md is the Sceptic's dated log, so it still counts 77 checks. Oriphim added the licence and wrote this note, with help from Claude Code.
+
 # Land-surface-temperature error budget for a generic MWIR + LWIR small-satellite imager
 
 Open study. Bands: MWIR 3.5-4.1 um, LWIR1 10.5-11.5 um, LWIR2 11.5-12.5 um. Target: land surface temperature (LST) to about 1 K.
