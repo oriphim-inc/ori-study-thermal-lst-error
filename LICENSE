@@ -1,0 +1,36 @@
+Copyright (c) 2026 ORIPHIM, Inc.
+
+This repository is licensed in two parts:
+
+- Code: every source file (such as the .py files) is under the MIT License, below.
+- Everything else, including the report (report/), the results (results/), the notes
+  (notes/), README.md, PLAN.md and LIMITS.md, is under the Creative Commons Attribution
+  4.0 International licence (CC BY 4.0):
+  https://creativecommons.org/licenses/by/4.0/legalcode
+  Please credit: "ORIPHIM, Inc., built with Ori (https://oriphim.com)".
+- Not covered: the files in data/ are third-party public data (HITRAN line lists and
+  collision-induced absorption, the MT_CKD water-vapour continuum files, ECOSTRESS
+  spectral library spectra, and the AFGL atmosphere and solar spectrum files from the
+  RFM and libRadtran distributions), kept here so the results can be reproduced. Each
+  stays under its source's own terms. Sources and file hashes are in notes/research.md.
+
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
