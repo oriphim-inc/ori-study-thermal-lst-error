@@ -1,0 +1,114 @@
+Part A: atmosphere
+  tropical: native w=4.08 g/cm2, Ts=299.7 K, 144 s; discarded-line tau bound max 1.1e-05
+  midlat_summer: native w=2.91 g/cm2, Ts=294.2 K, 148 s; discarded-line tau bound max 1.1e-05
+  midlat_winter: native w=0.85 g/cm2, Ts=272.2 K, 148 s; discarded-line tau bound max 1.1e-05
+  subarctic_winter: native w=0.42 g/cm2, Ts=257.2 K, 148 s; discarded-line tau bound max 1.1e-05
+Part B: emissivity
+Part C: error budget
+  fitting split-window coefficients ...
+{
+ "LWIR_single|eps0.01": {
+  "dominant_counts": {
+   "water_vapour": 90
+  },
+  "mean_variance_share": {
+   "water_vapour": 0.9681636711061153,
+   "emissivity": 0.00998573582870348,
+   "noise": 0.02185059306518126,
+   "split_window_fit": 0.0
+  },
+  "n_cases": 90
+ },
+ "LWIR_single|eps0.02": {
+  "dominant_counts": {
+   "water_vapour": 90
+  },
+  "mean_variance_share": {
+   "water_vapour": 0.9402894132637368,
+   "emissivity": 0.038696238161530026,
+   "noise": 0.021014348574733163,
+   "split_window_fit": 0.0
+  },
+  "n_cases": 90
+ },
+ "LWIR_split_window|eps0.01": {
+  "dominant_counts": {
+   "noise": 77,
+   "water_vapour": 13
+  },
+  "mean_variance_share": {
+   "water_vapour": 0.31828676261829125,
+   "emissivity": 0.08071534030557047,
+   "noise": 0.4667077584721381,
+   "split_window_fit": 0.1342901386040003
+  },
+  "n_cases": 90
+ },
+ "LWIR_split_window|eps0.02": {
+  "dominant_counts": {
+   "emissivity": 19,
+   "water_vapour": 12,
+   "noise": 59
+  },
+  "mean_variance_share": {
+   "water_vapour": 0.26232893474361946,
+   "emissivity": 0.25023672240165173,
+   "noise": 0.3776062621736129,
+   "split_window_fit": 0.1098280806811159
+  },
+  "n_cases": 90
+ },
+ "MWIR_night|eps0.01": {
+  "dominant_counts": {
+   "water_vapour": 75,
+   "noise": 15
+  },
+  "mean_variance_share": {
+   "water_vapour": 0.4713157272990493,
+   "emissivity": 0.2287893374328846,
+   "noise": 0.2998949352680661,
+   "split_window_fit": 0.0
+  },
+  "n_cases": 90
+ },
+ "MWIR_night|eps0.02": {
+  "dominant_counts": {
+   "emissivity": 80,
+   "water_vapour": 10
+  },
+  "mean_variance_share": {
+   "water_vapour": 0.2877132759809366,
+   "emissivity": 0.5372856345868168,
+   "noise": 0.1750010894322467,
+   "split_window_fit": 0.0
+  },
+  "n_cases": 90
+ },
+ "MWIR_day|eps0.01": {
+  "dominant_counts": {
+   "emissivity": 47,
+   "water_vapour": 43
+  },
+  "mean_variance_share": {
+   "water_vapour": 0.43130141513201065,
+   "emissivity": 0.5202219079880691,
+   "noise": 0.048476676879920265,
+   "split_window_fit": 0.0
+  },
+  "n_cases": 90
+ },
+ "MWIR_day|eps0.02": {
+  "dominant_counts": {
+   "emissivity": 90
+  },
+  "mean_variance_share": {
+   "water_vapour": 0.17966883834201872,
+   "emissivity": 0.8018991116460856,
+   "noise": 0.018432050011895684,
+   "split_window_fit": 0.0
+  },
+  "n_cases": 90
+ }
+}
+Convergence checks
+done in 965 s

@@ -1,0 +1,459 @@
+{
+ "settings": {
+  "nedt_ref_K": 0.2,
+  "solar_zenith_deg": 30.0,
+  "wv_error_frac": 0.2,
+  "eps_unc": [
+   0.01,
+   0.02
+  ]
+ },
+ "dominant_source_humid_w_ge_4": {
+  "LWIR_single|eps0.01": {
+   "dominant_counts": {
+    "water_vapour": 90
+   },
+   "mean_variance_share": {
+    "water_vapour": 0.9681636711061153,
+    "emissivity": 0.00998573582870348,
+    "noise": 0.02185059306518126,
+    "split_window_fit": 0.0
+   },
+   "n_cases": 90
+  },
+  "LWIR_single|eps0.02": {
+   "dominant_counts": {
+    "water_vapour": 90
+   },
+   "mean_variance_share": {
+    "water_vapour": 0.9402894132637368,
+    "emissivity": 0.038696238161530026,
+    "noise": 0.021014348574733163,
+    "split_window_fit": 0.0
+   },
+   "n_cases": 90
+  },
+  "LWIR_split_window|eps0.01": {
+   "dominant_counts": {
+    "noise": 77,
+    "water_vapour": 13
+   },
+   "mean_variance_share": {
+    "water_vapour": 0.31828676261829125,
+    "emissivity": 0.08071534030557047,
+    "noise": 0.4667077584721381,
+    "split_window_fit": 0.1342901386040003
+   },
+   "n_cases": 90
+  },
+  "LWIR_split_window|eps0.02": {
+   "dominant_counts": {
+    "emissivity": 19,
+    "water_vapour": 12,
+    "noise": 59
+   },
+   "mean_variance_share": {
+    "water_vapour": 0.26232893474361946,
+    "emissivity": 0.25023672240165173,
+    "noise": 0.3776062621736129,
+    "split_window_fit": 0.1098280806811159
+   },
+   "n_cases": 90
+  },
+  "MWIR_night|eps0.01": {
+   "dominant_counts": {
+    "water_vapour": 75,
+    "noise": 15
+   },
+   "mean_variance_share": {
+    "water_vapour": 0.4713157272990493,
+    "emissivity": 0.2287893374328846,
+    "noise": 0.2998949352680661,
+    "split_window_fit": 0.0
+   },
+   "n_cases": 90
+  },
+  "MWIR_night|eps0.02": {
+   "dominant_counts": {
+    "emissivity": 80,
+    "water_vapour": 10
+   },
+   "mean_variance_share": {
+    "water_vapour": 0.2877132759809366,
+    "emissivity": 0.5372856345868168,
+    "noise": 0.1750010894322467,
+    "split_window_fit": 0.0
+   },
+   "n_cases": 90
+  },
+  "MWIR_day|eps0.01": {
+   "dominant_counts": {
+    "emissivity": 47,
+    "water_vapour": 43
+   },
+   "mean_variance_share": {
+    "water_vapour": 0.43130141513201065,
+    "emissivity": 0.5202219079880691,
+    "noise": 0.048476676879920265,
+    "split_window_fit": 0.0
+   },
+   "n_cases": 90
+  },
+  "MWIR_day|eps0.02": {
+   "dominant_counts": {
+    "emissivity": 90
+   },
+   "mean_variance_share": {
+    "water_vapour": 0.17966883834201872,
+    "emissivity": 0.8018991116460856,
+    "noise": 0.018432050011895684,
+    "split_window_fit": 0.0
+   },
+   "n_cases": 90
+  }
+ },
+ "fraction_physical_cases_under_1K": {
+  "LWIR_single|eps0.01|nedt0.1": 0.6978021978021978,
+  "LWIR_single|eps0.01|nedt0.2": 0.6868131868131868,
+  "LWIR_single|eps0.01|nedt0.3": 0.6666666666666666,
+  "LWIR_single|eps0.01|nedt0.5": 0.5879120879120879,
+  "LWIR_single|eps0.02|nedt0.1": 0.07326007326007326,
+  "LWIR_single|eps0.02|nedt0.2": 0.04945054945054945,
+  "LWIR_single|eps0.02|nedt0.3": 0.0,
+  "LWIR_single|eps0.02|nedt0.5": 0.0,
+  "LWIR_split_window|eps0.01|nedt0.1": 0.0,
+  "LWIR_split_window|eps0.01|nedt0.2": 0.0,
+  "LWIR_split_window|eps0.01|nedt0.3": 0.0,
+  "LWIR_split_window|eps0.01|nedt0.5": 0.0,
+  "LWIR_split_window|eps0.02|nedt0.1": 0.0,
+  "LWIR_split_window|eps0.02|nedt0.2": 0.0,
+  "LWIR_split_window|eps0.02|nedt0.3": 0.0,
+  "LWIR_split_window|eps0.02|nedt0.5": 0.0,
+  "MWIR_night|eps0.01|nedt0.1": 1.0,
+  "MWIR_night|eps0.01|nedt0.2": 1.0,
+  "MWIR_night|eps0.01|nedt0.3": 1.0,
+  "MWIR_night|eps0.01|nedt0.5": 1.0,
+  "MWIR_night|eps0.02|nedt0.1": 1.0,
+  "MWIR_night|eps0.02|nedt0.2": 1.0,
+  "MWIR_night|eps0.02|nedt0.3": 1.0,
+  "MWIR_night|eps0.02|nedt0.5": 1.0,
+  "MWIR_day|eps0.01|nedt0.1": 0.0,
+  "MWIR_day|eps0.01|nedt0.2": 0.0,
+  "MWIR_day|eps0.01|nedt0.3": 0.0,
+  "MWIR_day|eps0.01|nedt0.5": 0.0,
+  "MWIR_day|eps0.02|nedt0.1": 0.0,
+  "MWIR_day|eps0.02|nedt0.2": 0.0,
+  "MWIR_day|eps0.02|nedt0.3": 0.0,
+  "MWIR_day|eps0.02|nedt0.5": 0.0
+ },
+ "fraction_physical_cases_under_1K_correlated_eps": {
+  "LWIR_single|eps0.01|nedt0.1": 0.6978021978021978,
+  "LWIR_single|eps0.01|nedt0.2": 0.6868131868131868,
+  "LWIR_single|eps0.01|nedt0.3": 0.6666666666666666,
+  "LWIR_single|eps0.01|nedt0.5": 0.5879120879120879,
+  "LWIR_single|eps0.02|nedt0.1": 0.07326007326007326,
+  "LWIR_single|eps0.02|nedt0.2": 0.04945054945054945,
+  "LWIR_single|eps0.02|nedt0.3": 0.0,
+  "LWIR_single|eps0.02|nedt0.5": 0.0,
+  "LWIR_split_window|eps0.01|nedt0.1": 0.608058608058608,
+  "LWIR_split_window|eps0.01|nedt0.2": 0.3663003663003663,
+  "LWIR_split_window|eps0.01|nedt0.3": 0.07326007326007326,
+  "LWIR_split_window|eps0.01|nedt0.5": 0.0,
+  "LWIR_split_window|eps0.02|nedt0.1": 0.0,
+  "LWIR_split_window|eps0.02|nedt0.2": 0.0,
+  "LWIR_split_window|eps0.02|nedt0.3": 0.0,
+  "LWIR_split_window|eps0.02|nedt0.5": 0.0,
+  "MWIR_night|eps0.01|nedt0.1": 1.0,
+  "MWIR_night|eps0.01|nedt0.2": 1.0,
+  "MWIR_night|eps0.01|nedt0.3": 1.0,
+  "MWIR_night|eps0.01|nedt0.5": 1.0,
+  "MWIR_night|eps0.02|nedt0.1": 1.0,
+  "MWIR_night|eps0.02|nedt0.2": 1.0,
+  "MWIR_night|eps0.02|nedt0.3": 1.0,
+  "MWIR_night|eps0.02|nedt0.5": 1.0,
+  "MWIR_day|eps0.01|nedt0.1": 0.0,
+  "MWIR_day|eps0.01|nedt0.2": 0.0,
+  "MWIR_day|eps0.01|nedt0.3": 0.0,
+  "MWIR_day|eps0.01|nedt0.5": 0.0,
+  "MWIR_day|eps0.02|nedt0.1": 0.0,
+  "MWIR_day|eps0.02|nedt0.2": 0.0,
+  "MWIR_day|eps0.02|nedt0.3": 0.0,
+  "MWIR_day|eps0.02|nedt0.5": 0.0
+ },
+ "dominant_source_humid_vs_nedt": {
+  "LWIR_single|eps0.01|nedt0.1": {
+   "water_vapour": 90
+  },
+  "LWIR_split_window|eps0.01|nedt0.1": {
+   "water_vapour": 75,
+   "emissivity": 4,
+   "split_window_fit": 11
+  },
+  "MWIR_night|eps0.01|nedt0.1": {
+   "water_vapour": 79,
+   "emissivity": 11
+  },
+  "MWIR_day|eps0.01|nedt0.1": {
+   "emissivity": 47,
+   "water_vapour": 43
+  },
+  "LWIR_single|eps0.01|nedt0.3": {
+   "water_vapour": 90
+  },
+  "LWIR_split_window|eps0.01|nedt0.3": {
+   "noise": 90
+  },
+  "MWIR_night|eps0.01|nedt0.3": {
+   "noise": 67,
+   "water_vapour": 23
+  },
+  "MWIR_day|eps0.01|nedt0.3": {
+   "emissivity": 47,
+   "water_vapour": 43
+  },
+  "LWIR_single|eps0.01|nedt0.5": {
+   "water_vapour": 90
+  },
+  "LWIR_split_window|eps0.01|nedt0.5": {
+   "noise": 90
+  },
+  "MWIR_night|eps0.01|nedt0.5": {
+   "noise": 90
+  },
+  "MWIR_day|eps0.01|nedt0.5": {
+   "emissivity": 47,
+   "water_vapour": 43
+  }
+ },
+ "max_w_under_1K_at_nedt_ref": {
+  "tropical|LWIR_single|soil_loam|eps0.01": 3.1,
+  "tropical|LWIR_single|soil_loam|eps0.02": 0.0,
+  "tropical|LWIR_split_window|soil_loam|eps0.01": 0.0,
+  "tropical|LWIR_split_window|soil_loam|eps0.02": 0.0,
+  "tropical|MWIR_night|soil_loam|eps0.01": 5.4,
+  "tropical|MWIR_night|soil_loam|eps0.02": 5.4,
+  "tropical|MWIR_day|soil_loam|eps0.01": 0.0,
+  "tropical|MWIR_day|soil_loam|eps0.02": 0.0,
+  "tropical|LWIR_single|soil_quartz_sand|eps0.01": 3.1,
+  "tropical|LWIR_single|soil_quartz_sand|eps0.02": 0.0,
+  "tropical|LWIR_split_window|soil_quartz_sand|eps0.01": 0.0,
+  "tropical|LWIR_split_window|soil_quartz_sand|eps0.02": 0.0,
+  "tropical|MWIR_night|soil_quartz_sand|eps0.01": 5.4,
+  "tropical|MWIR_night|soil_quartz_sand|eps0.02": 5.4,
+  "tropical|MWIR_day|soil_quartz_sand|eps0.01": 0.0,
+  "tropical|MWIR_day|soil_quartz_sand|eps0.02": 0.0,
+  "tropical|LWIR_single|grass_crop_proxy|eps0.01": 2.9,
+  "tropical|LWIR_single|grass_crop_proxy|eps0.02": 0.0,
+  "tropical|LWIR_split_window|grass_crop_proxy|eps0.01": 0.0,
+  "tropical|LWIR_split_window|grass_crop_proxy|eps0.02": 0.0,
+  "tropical|MWIR_night|grass_crop_proxy|eps0.01": 5.4,
+  "tropical|MWIR_night|grass_crop_proxy|eps0.02": 5.4,
+  "tropical|MWIR_day|grass_crop_proxy|eps0.01": 0.0,
+  "tropical|MWIR_day|grass_crop_proxy|eps0.02": 0.0,
+  "tropical|LWIR_single|concrete|eps0.01": 3.3,
+  "tropical|LWIR_single|concrete|eps0.02": 0.0,
+  "tropical|LWIR_split_window|concrete|eps0.01": 0.0,
+  "tropical|LWIR_split_window|concrete|eps0.02": 0.0,
+  "tropical|MWIR_night|concrete|eps0.01": 5.4,
+  "tropical|MWIR_night|concrete|eps0.02": 5.4,
+  "tropical|MWIR_day|concrete|eps0.01": 0.0,
+  "tropical|MWIR_day|concrete|eps0.02": 0.0,
+  "tropical|LWIR_single|asphalt|eps0.01": 3.1,
+  "tropical|LWIR_single|asphalt|eps0.02": 0.0,
+  "tropical|LWIR_split_window|asphalt|eps0.01": 0.0,
+  "tropical|LWIR_split_window|asphalt|eps0.02": 0.0,
+  "tropical|MWIR_night|asphalt|eps0.01": 5.4,
+  "tropical|MWIR_night|asphalt|eps0.02": 5.4,
+  "tropical|MWIR_day|asphalt|eps0.01": 0.0,
+  "tropical|MWIR_day|asphalt|eps0.02": 0.0,
+  "tropical|LWIR_single|water|eps0.01": 2.8,
+  "tropical|LWIR_single|water|eps0.02": 0.0,
+  "tropical|LWIR_split_window|water|eps0.01": 0.0,
+  "tropical|LWIR_split_window|water|eps0.02": 0.0,
+  "tropical|MWIR_night|water|eps0.01": 5.4,
+  "tropical|MWIR_night|water|eps0.02": 5.4,
+  "tropical|MWIR_day|water|eps0.01": 0.0,
+  "tropical|MWIR_day|water|eps0.02": 0.0,
+  "midlat_summer|LWIR_single|soil_loam|eps0.01": 3.4,
+  "midlat_summer|LWIR_single|soil_loam|eps0.02": 2.9,
+  "midlat_summer|LWIR_split_window|soil_loam|eps0.01": 0.0,
+  "midlat_summer|LWIR_split_window|soil_loam|eps0.02": 0.0,
+  "midlat_summer|MWIR_night|soil_loam|eps0.01": 3.8,
+  "midlat_summer|MWIR_night|soil_loam|eps0.02": 3.8,
+  "midlat_summer|MWIR_day|soil_loam|eps0.01": 0.0,
+  "midlat_summer|MWIR_day|soil_loam|eps0.02": 0.0,
+  "midlat_summer|LWIR_single|soil_quartz_sand|eps0.01": 3.4,
+  "midlat_summer|LWIR_single|soil_quartz_sand|eps0.02": 2.8,
+  "midlat_summer|LWIR_split_window|soil_quartz_sand|eps0.01": 0.0,
+  "midlat_summer|LWIR_split_window|soil_quartz_sand|eps0.02": 0.0,
+  "midlat_summer|MWIR_night|soil_quartz_sand|eps0.01": 3.8,
+  "midlat_summer|MWIR_night|soil_quartz_sand|eps0.02": 3.8,
+  "midlat_summer|MWIR_day|soil_quartz_sand|eps0.01": 0.0,
+  "midlat_summer|MWIR_day|soil_quartz_sand|eps0.02": 0.0,
+  "midlat_summer|LWIR_single|grass_crop_proxy|eps0.01": 3.1,
+  "midlat_summer|LWIR_single|grass_crop_proxy|eps0.02": 0.0,
+  "midlat_summer|LWIR_split_window|grass_crop_proxy|eps0.01": 0.0,
+  "midlat_summer|LWIR_split_window|grass_crop_proxy|eps0.02": 0.0,
+  "midlat_summer|MWIR_night|grass_crop_proxy|eps0.01": 3.8,
+  "midlat_summer|MWIR_night|grass_crop_proxy|eps0.02": 3.8,
+  "midlat_summer|MWIR_day|grass_crop_proxy|eps0.01": 0.0,
+  "midlat_summer|MWIR_day|grass_crop_proxy|eps0.02": 0.0,
+  "midlat_summer|LWIR_single|concrete|eps0.01": 3.5,
+  "midlat_summer|LWIR_single|concrete|eps0.02": 3.2,
+  "midlat_summer|LWIR_split_window|concrete|eps0.01": 0.0,
+  "midlat_summer|LWIR_split_window|concrete|eps0.02": 0.0,
+  "midlat_summer|MWIR_night|concrete|eps0.01": 3.8,
+  "midlat_summer|MWIR_night|concrete|eps0.02": 3.8,
+  "midlat_summer|MWIR_day|concrete|eps0.01": 0.0,
+  "midlat_summer|MWIR_day|concrete|eps0.02": 0.0,
+  "midlat_summer|LWIR_single|asphalt|eps0.01": 3.4,
+  "midlat_summer|LWIR_single|asphalt|eps0.02": 2.9,
+  "midlat_summer|LWIR_split_window|asphalt|eps0.01": 0.0,
+  "midlat_summer|LWIR_split_window|asphalt|eps0.02": 0.0,
+  "midlat_summer|MWIR_night|asphalt|eps0.01": 3.8,
+  "midlat_summer|MWIR_night|asphalt|eps0.02": 3.8,
+  "midlat_summer|MWIR_day|asphalt|eps0.01": 0.0,
+  "midlat_summer|MWIR_day|asphalt|eps0.02": 0.0,
+  "midlat_summer|LWIR_single|water|eps0.01": 3.0,
+  "midlat_summer|LWIR_single|water|eps0.02": 0.0,
+  "midlat_summer|LWIR_split_window|water|eps0.01": 0.0,
+  "midlat_summer|LWIR_split_window|water|eps0.02": 0.0,
+  "midlat_summer|MWIR_night|water|eps0.01": 3.8,
+  "midlat_summer|MWIR_night|water|eps0.02": 3.8,
+  "midlat_summer|MWIR_day|water|eps0.01": 0.0,
+  "midlat_summer|MWIR_day|water|eps0.02": 0.0,
+  "midlat_winter|LWIR_single|soil_loam|eps0.01": 1.1,
+  "midlat_winter|LWIR_single|soil_loam|eps0.02": 0.0,
+  "midlat_winter|LWIR_split_window|soil_loam|eps0.01": 0.0,
+  "midlat_winter|LWIR_split_window|soil_loam|eps0.02": 0.0,
+  "midlat_winter|MWIR_night|soil_loam|eps0.01": 1.1,
+  "midlat_winter|MWIR_night|soil_loam|eps0.02": 1.1,
+  "midlat_winter|MWIR_day|soil_loam|eps0.01": 0.0,
+  "midlat_winter|MWIR_day|soil_loam|eps0.02": 0.0,
+  "midlat_winter|LWIR_single|soil_quartz_sand|eps0.01": 1.1,
+  "midlat_winter|LWIR_single|soil_quartz_sand|eps0.02": 0.0,
+  "midlat_winter|LWIR_split_window|soil_quartz_sand|eps0.01": 0.0,
+  "midlat_winter|LWIR_split_window|soil_quartz_sand|eps0.02": 0.0,
+  "midlat_winter|MWIR_night|soil_quartz_sand|eps0.01": 1.1,
+  "midlat_winter|MWIR_night|soil_quartz_sand|eps0.02": 1.1,
+  "midlat_winter|MWIR_day|soil_quartz_sand|eps0.01": 0.0,
+  "midlat_winter|MWIR_day|soil_quartz_sand|eps0.02": 0.0,
+  "midlat_winter|LWIR_single|grass_crop_proxy|eps0.01": 1.1,
+  "midlat_winter|LWIR_single|grass_crop_proxy|eps0.02": 0.0,
+  "midlat_winter|LWIR_split_window|grass_crop_proxy|eps0.01": 0.0,
+  "midlat_winter|LWIR_split_window|grass_crop_proxy|eps0.02": 0.0,
+  "midlat_winter|MWIR_night|grass_crop_proxy|eps0.01": 1.1,
+  "midlat_winter|MWIR_night|grass_crop_proxy|eps0.02": 1.1,
+  "midlat_winter|MWIR_day|grass_crop_proxy|eps0.01": 0.0,
+  "midlat_winter|MWIR_day|grass_crop_proxy|eps0.02": 0.0,
+  "midlat_winter|LWIR_single|concrete|eps0.01": 1.1,
+  "midlat_winter|LWIR_single|concrete|eps0.02": 0.0,
+  "midlat_winter|LWIR_split_window|concrete|eps0.01": 0.0,
+  "midlat_winter|LWIR_split_window|concrete|eps0.02": 0.0,
+  "midlat_winter|MWIR_night|concrete|eps0.01": 1.1,
+  "midlat_winter|MWIR_night|concrete|eps0.02": 1.1,
+  "midlat_winter|MWIR_day|concrete|eps0.01": 0.0,
+  "midlat_winter|MWIR_day|concrete|eps0.02": 0.0,
+  "midlat_winter|LWIR_single|asphalt|eps0.01": 1.1,
+  "midlat_winter|LWIR_single|asphalt|eps0.02": 0.0,
+  "midlat_winter|LWIR_split_window|asphalt|eps0.01": 0.0,
+  "midlat_winter|LWIR_split_window|asphalt|eps0.02": 0.0,
+  "midlat_winter|MWIR_night|asphalt|eps0.01": 1.1,
+  "midlat_winter|MWIR_night|asphalt|eps0.02": 1.1,
+  "midlat_winter|MWIR_day|asphalt|eps0.01": 0.0,
+  "midlat_winter|MWIR_day|asphalt|eps0.02": 0.0,
+  "midlat_winter|LWIR_single|water|eps0.01": 1.1,
+  "midlat_winter|LWIR_single|water|eps0.02": 0.0,
+  "midlat_winter|LWIR_split_window|water|eps0.01": 0.0,
+  "midlat_winter|LWIR_split_window|water|eps0.02": 0.0,
+  "midlat_winter|MWIR_night|water|eps0.01": 1.1,
+  "midlat_winter|MWIR_night|water|eps0.02": 1.1,
+  "midlat_winter|MWIR_day|water|eps0.01": 0.0,
+  "midlat_winter|MWIR_day|water|eps0.02": 0.0,
+  "subarctic_winter|LWIR_single|soil_loam|eps0.01": 0.0,
+  "subarctic_winter|LWIR_single|soil_loam|eps0.02": 0.0,
+  "subarctic_winter|LWIR_split_window|soil_loam|eps0.01": 0.0,
+  "subarctic_winter|LWIR_split_window|soil_loam|eps0.02": 0.0,
+  "subarctic_winter|MWIR_night|soil_loam|eps0.01": 0.0,
+  "subarctic_winter|MWIR_night|soil_loam|eps0.02": 0.0,
+  "subarctic_winter|MWIR_day|soil_loam|eps0.01": 0.0,
+  "subarctic_winter|MWIR_day|soil_loam|eps0.02": 0.0,
+  "subarctic_winter|LWIR_single|soil_quartz_sand|eps0.01": 0.0,
+  "subarctic_winter|LWIR_single|soil_quartz_sand|eps0.02": 0.0,
+  "subarctic_winter|LWIR_split_window|soil_quartz_sand|eps0.01": 0.0,
+  "subarctic_winter|LWIR_split_window|soil_quartz_sand|eps0.02": 0.0,
+  "subarctic_winter|MWIR_night|soil_quartz_sand|eps0.01": 0.0,
+  "subarctic_winter|MWIR_night|soil_quartz_sand|eps0.02": 0.0,
+  "subarctic_winter|MWIR_day|soil_quartz_sand|eps0.01": 0.0,
+  "subarctic_winter|MWIR_day|soil_quartz_sand|eps0.02": 0.0,
+  "subarctic_winter|LWIR_single|grass_crop_proxy|eps0.01": 0.0,
+  "subarctic_winter|LWIR_single|grass_crop_proxy|eps0.02": 0.0,
+  "subarctic_winter|LWIR_split_window|grass_crop_proxy|eps0.01": 0.0,
+  "subarctic_winter|LWIR_split_window|grass_crop_proxy|eps0.02": 0.0,
+  "subarctic_winter|MWIR_night|grass_crop_proxy|eps0.01": 0.0,
+  "subarctic_winter|MWIR_night|grass_crop_proxy|eps0.02": 0.0,
+  "subarctic_winter|MWIR_day|grass_crop_proxy|eps0.01": 0.0,
+  "subarctic_winter|MWIR_day|grass_crop_proxy|eps0.02": 0.0,
+  "subarctic_winter|LWIR_single|concrete|eps0.01": 0.0,
+  "subarctic_winter|LWIR_single|concrete|eps0.02": 0.0,
+  "subarctic_winter|LWIR_split_window|concrete|eps0.01": 0.0,
+  "subarctic_winter|LWIR_split_window|concrete|eps0.02": 0.0,
+  "subarctic_winter|MWIR_night|concrete|eps0.01": 0.0,
+  "subarctic_winter|MWIR_night|concrete|eps0.02": 0.0,
+  "subarctic_winter|MWIR_day|concrete|eps0.01": 0.0,
+  "subarctic_winter|MWIR_day|concrete|eps0.02": 0.0,
+  "subarctic_winter|LWIR_single|asphalt|eps0.01": 0.0,
+  "subarctic_winter|LWIR_single|asphalt|eps0.02": 0.0,
+  "subarctic_winter|LWIR_split_window|asphalt|eps0.01": 0.0,
+  "subarctic_winter|LWIR_split_window|asphalt|eps0.02": 0.0,
+  "subarctic_winter|MWIR_night|asphalt|eps0.01": 0.0,
+  "subarctic_winter|MWIR_night|asphalt|eps0.02": 0.0,
+  "subarctic_winter|MWIR_day|asphalt|eps0.01": 0.0,
+  "subarctic_winter|MWIR_day|asphalt|eps0.02": 0.0,
+  "subarctic_winter|LWIR_single|water|eps0.01": 0.0,
+  "subarctic_winter|LWIR_single|water|eps0.02": 0.0,
+  "subarctic_winter|LWIR_split_window|water|eps0.01": 0.0,
+  "subarctic_winter|LWIR_split_window|water|eps0.02": 0.0,
+  "subarctic_winter|MWIR_night|water|eps0.01": 0.0,
+  "subarctic_winter|MWIR_night|water|eps0.02": 0.0,
+  "subarctic_winter|MWIR_day|water|eps0.01": 0.0,
+  "subarctic_winter|MWIR_day|water|eps0.02": 0.0
+ },
+ "max_abs_zero_perturbation_bias_physical_methods_K": 5.684341886080802e-14,
+ "split_window_case_bias_K": {
+  "median": 0.09479946111321169,
+  "max": 0.6621928176037386
+ },
+ "band_emissivity": {
+  "soil_loam": {
+   "MWIR": 0.873936725720722,
+   "LWIR1": 0.9656900651447866,
+   "LWIR2": 0.9757685174891992
+  },
+  "soil_quartz_sand": {
+   "MWIR": 0.8207325191831986,
+   "LWIR1": 0.966757765181803,
+   "LWIR2": 0.9781920729132276
+  },
+  "grass_crop_proxy": {
+   "MWIR": 0.9829384299825472,
+   "LWIR1": 0.9838122161445337,
+   "LWIR2": 0.9885585701851889
+  },
+  "concrete": {
+   "MWIR": 0.8824732159111003,
+   "LWIR1": 0.9550139013101635,
+   "LWIR2": 0.9684542933856913
+  },
+  "asphalt": {
+   "MWIR": 0.9179753478305971,
+   "LWIR1": 0.9654044188751645,
+   "LWIR2": 0.9762421238500614
+  },
+  "water": {
+   "MWIR": 0.9757495309082619,
+   "LWIR1": 0.9907592213562838,
+   "LWIR2": 0.985466269290497
+  }
+ }
+}

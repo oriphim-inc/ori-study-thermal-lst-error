@@ -1,0 +1,12 @@
+[project]
+name = "lstbudget"
+version = "0.1.0"
+description = "LST error budget for a generic MWIR+LWIR thermal imager (open study)"
+requires-python = ">=3.11"
+dependencies = ["numpy", "scipy", "matplotlib", "hitran-api", "pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

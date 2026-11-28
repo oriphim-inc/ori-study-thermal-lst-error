@@ -1,0 +1,7 @@
+surface,ecostress_file,MWIR,LWIR1,LWIR2
+soil_loam,soil.inceptisol.haplumbrept.none.all.88p4699.jhu.becknic.spectrum.txt,0.8739,0.9657,0.9758
+soil_quartz_sand,soil.entisol.quartzipsamment.none.all.87p706.jhu.becknic.spectrum.txt,0.8207,0.9668,0.9782
+grass_crop_proxy,vegetation.grass.unknown.unknown.all.grass.jhu.becknic.spectrum.txt,0.9829,0.9838,0.9886
+concrete,manmade.concrete.constructionconcrete.solid.all.0598uuucnc.jhu.becknic.spectrum.txt,0.8825,0.9550,0.9685
+asphalt,manmade.road.pavingasphalt.solid.all.0095uuuasp.jhu.becknic.spectrum.txt,0.9180,0.9654,0.9762
+water,water.tapwater.none.liquid.all.tapwater.jhu.becknic.spectrum.txt,0.9757,0.9908,0.9855
